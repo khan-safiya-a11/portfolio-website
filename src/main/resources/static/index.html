@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safiya Khan | Full Stack Dev & AI Enthusiast</title>
+    <meta name="description" content="Portfolio of Safiya Khan, a Computer Science and Engineering student specializing in web development, AI, and data analytics.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Grid / Glow Elements -->
+    <div class="tech-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="bracket">&lt;</span><span class="logo-text">Safiya-Khan</span><span class="divider">.</span><span class="logo-ext">dev</span><span class="bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active"><i data-lucide="home"></i>Home</a>
+                <a href="#about"><i data-lucide="user"></i>About</a>
+                <a href="#skills"><i data-lucide="cpu"></i>Skills</a>
+                <a href="#projects"><i data-lucide="folder-git-2"></i>Projects</a>
+                <a href="#resume"><i data-lucide="file-text"></i>Resume</a>
+                <a href="#contact"><i data-lucide="mail"></i>Contact</a>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav">
+        <a href="#home" class="mobile-link active"><i data-lucide="home"></i>Home</a>
+        <a href="#about" class="mobile-link"><i data-lucide="user"></i>About</a>
+        <a href="#skills" class="mobile-link"><i data-lucide="cpu"></i>Skills</a>
+        <a href="#projects" class="mobile-link"><i data-lucide="folder-git-2"></i>Projects</a>
+        <a href="#resume" class="mobile-link"><i data-lucide="file-text"></i>Resume</a>
+        <a href="#contact" class="mobile-link"><i data-lucide="mail"></i>Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero / Home Section -->
+        <section id="home" class="hero-section section">
+            <div class="hero-container">
+                <div class="hero-text-content">
+                    <div class="greeting-badge">
+                        <span class="pulse-dot"></span> Available for Internships
+                    </div>
+                    <h1 class="hero-title">
+                        Hello, I'm <br>
+                        <span class="gradient-text">Safiya Khan</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span id="typewriter"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        A Computer Science and Engineering student specializing in full-stack web development, machine learning, and data analytics. Eager to solve real-world problems and build efficient software solutions.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                            <i data-lucide="message-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+                <i data-lucide="chevrons-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// 01. Profile</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-bio">
+                        <div class="bio-card">
+                            <p>
+                                I am currently pursuing a Diploma in <strong>Computer Science and Engineering</strong> at Arvind Gavali College of Engineering, with a deep interest in Web Development, Artificial Intelligence, and Data Analytics. I love working at the intersection of robust backend integration and smart predictive systems.
+                            </p>
+                            <p>
+                                My technical journey includes full-stack development, database design, and machine learning fundamentals. I thrive on translating business logic into clean code, exploring dataset patterns, and building responsive user experiences.
+                            </p>
+                            
+                            <div class="stats-grid">
+                                <div class="stat-box">
+                                    <span class="stat-number">92.4%</span>
+                                    <span class="stat-label">SSC Score</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-number">3+</span>
+                                    <span class="stat-label">Projects Built</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="stat-number">3 Mos</span>
+                                    <span class="stat-label">Internship</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-focus">
+                        <h3 class="focus-title"><i data-lucide="target"></i> Areas of Interest</h3>
+                        <div class="focus-cards">
+                            <div class="focus-card">
+                                <div class="focus-icon-wrap">
+                                    <i data-lucide="globe"></i>
+                                </div>
+                                <h4>Web Development</h4>
+                                <p>Building responsive web layouts and secure back-end API integrations using Spring Boot and Flask.</p>
+                            </div>
+                            <div class="focus-card">
+                                <div class="focus-icon-wrap">
+                                    <i data-lucide="brain"></i>
+                                </div>
+                                <h4>Artificial Intelligence</h4>
+                                <p>Designing machine learning models and NLP analyzers using Python and modern algorithms.</p>
+                            </div>
+                            <div class="focus-card">
+                                <div class="focus-icon-wrap">
+                                    <i data-lucide="bar-chart-3"></i>
+                                </div>
+                                <h4>Data Analytics</h4>
+                                <p>Exploring datasets, executing statistical tests, and generating charts using Pandas and Seaborn.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// 02. Stack</span>
+                    <h2 class="section-title">Technical Skillset</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skills-category-card">
+                        <div class="category-header">
+                            <i data-lucide="code"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-pct">90%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-pct">85%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5 / CSS3</span>
+                                    <span class="skill-pct">90%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web & Backend -->
+                    <div class="skills-category-card">
+                        <div class="category-header">
+                            <i data-lucide="layers"></i>
+                            <h3>Frameworks & Web</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Bootstrap & Responsive</span>
+                                    <span class="skill-pct">85%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Spring Boot</span>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Flask Basics</span>
+                                    <span class="skill-pct">70%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MySQL & Databases</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Domain -->
+                    <div class="skills-category-card">
+                        <div class="category-header">
+                            <i data-lucide="terminal"></i>
+                            <h3>Tools & Domains</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">REST APIs & Integrations</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <span class="skill-pct">85%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Postman & Testing</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">ML & Data Analytics</span>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <div class="skill-bar-outer">
+                                    <div class="skill-bar-inner" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// 03. Portfolio</span>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="ai">AI / ML</button>
+                    <button class="filter-btn" data-filter="data">Data Analytics</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="ai">
+                        <div class="project-image-placeholder">
+                            <i data-lucide="brain" class="card-bg-icon"></i>
+                            <div class="glow-element"></div>
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" class="proj-link" aria-label="GitHub link"><i data-lucide="github"></i></a>
+                                <a href="#" class="proj-link" aria-label="Details link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-type">AI & NLP Project</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3 class="project-card-title">AI Career Guidance & Resume Analyzer</h3>
+                            <p class="project-card-description">
+                                Developed an automated parser that analyzes resume text, extracts core skills, evaluates match ratios against target job roles, and recommends personalized career paths.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>NLTK / NLP</span>
+                                <span>Machine Learning</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-image-placeholder">
+                            <i data-lucide="messages-square" class="card-bg-icon"></i>
+                            <div class="glow-element"></div>
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" class="proj-link" aria-label="GitHub link"><i data-lucide="github"></i></a>
+                                <a href="#" class="proj-link" aria-label="Details link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-type">Full Stack Web</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3 class="project-card-title">Real-Time Messaging Application</h3>
+                            <p class="project-card-description">
+                                Engineered a real-time responsive chat portal featuring WebSockets for instant message distribution, JWT authentication, MySQL schema storage, and clean Spring Boot backend API layouts.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Spring Boot</span>
+                                <span>WebSockets</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="data">
+                        <div class="project-image-placeholder">
+                            <i data-lucide="bar-chart-3" class="card-bg-icon"></i>
+                            <div class="glow-element"></div>
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" class="proj-link" aria-label="GitHub link"><i data-lucide="github"></i></a>
+                                <a href="#" class="proj-link" aria-label="Details link"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-type">Data Analytics</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3 class="project-card-title">Netflix Analysis Project</h3>
+                            <p class="project-card-description">
+                                Executed exploratory data analysis (EDA) on raw Netflix content. Visualized growth indices, content category splits, geographic layouts, and rating profiles using Python analytics toolsets.
+                            </p>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>Matplotlib</span>
+                                <span>Seaborn</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume-section section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// 04. Timeline</span>
+                    <h2 class="section-title">Resume / Timeline</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="resume-grid">
+                    <!-- Education Column -->
+                    <div class="resume-col">
+                        <div class="timeline-heading">
+                            <i data-lucide="graduation-cap"></i>
+                            <h3>Education</h3>
+                        </div>
+                        <div class="timeline-track">
+                            <div class="timeline-item">
+                                <div class="timeline-dot-indicator"></div>
+                                <span class="timeline-date">2023 - 2026 (Ongoing)</span>
+                                <h4 class="timeline-title">Diploma In Computer Science And Engineering</h4>
+                                <h5 class="timeline-institution">Arvind Gavali College Of Engineering And Polytechnic, Satara</h5>
+                                <p class="timeline-detail">
+                                    Focusing on software development, operating systems, database design, and web technologies. Maintain strong academics and active involvement in engineering seminars.
+                                </p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot-indicator"></div>
+                                <span class="timeline-date">2022 - 2023</span>
+                                <h4 class="timeline-title">SSC Board Examination</h4>
+                                <h5 class="timeline-institution">Sau. Sushiladevi Salunkhe High School, Satara</h5>
+                                <p class="timeline-detail">
+                                    Graduated with an outstanding board examination score of 92.40%. Excelling in mathematics, science, and technical computer studies.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Column -->
+                    <div class="resume-col">
+                        <div class="timeline-heading">
+                            <i data-lucide="briefcase"></i>
+                            <h3>Experience & Leadership</h3>
+                        </div>
+                        <div class="timeline-track">
+                            <div class="timeline-item">
+                                <div class="timeline-dot-indicator"></div>
+                                <span class="timeline-date">2025 (3 Months)</span>
+                                <h4 class="timeline-title">Full Stack Development Intern</h4>
+                                <h5 class="timeline-institution">Montcrest Software Pvt. Ltd., Pune</h5>
+                                <p class="timeline-detail">
+                                    • Worked on responsive web application development using HTML, CSS, JavaScript, and Bootstrap.<br>
+                                    • Assisted in backend integration and REST API testing using Postman and Spring Boot concepts.<br>
+                                    • Collaborated with development teams to debug issues and improve application workflow.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Row -->
+                <div class="certifications-section">
+                    <div class="timeline-heading">
+                        <i data-lucide="award"></i>
+                        <h3>Certifications</h3>
+                    </div>
+                    <div class="cert-grid">
+                        <div class="cert-card">
+                            <span>Tata Group</span>
+                            <h4>Data Visualization Certification</h4>
+                            <p>Completed training covering chart design, data storytelling, and user experience visualization.</p>
+                        </div>
+                        <div class="cert-card">
+                            <span>Tata Group</span>
+                            <h4>Cybersecurity Analyst Certification</h4>
+                            <p>Acquired fundamentals of infrastructure security, firewall setups, and network monitoring.</p>
+                        </div>
+                        <div class="cert-card">
+                            <span>Deloitte</span>
+                            <h4>Cybersecurity Virtual Experience</h4>
+                            <p>Completed simulated analyst exercises assessing system integrity and server vulnerabilities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-download-wrap" style="margin-top: 3.5rem;">
+                    <a href="/safiyaResumepdf.pdf"
+                       download="safiyaResumepdf.pdf"
+                       class="btn btn-primary btn-glow"
+                       id="download-btn">
+                        <i data-lucide="download"></i>
+                        <span>Download FUll Resume PDF</span>
+                    </a>
+                </div>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// 05. Ping</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <div class="info-card-header">
+                            <h3>Let's collaborate on your next project!</h3>
+                            <p>I am currently seeking Summer internships 2026 and co-op opportunities in Full Stack Web Development, Artificial Intelligence, and Data Analytics.</p>
+                        </div>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon"><i data-lucide="mail"></i></div>
+                                <div class="method-content">
+                                    <span class="method-label">Direct Email</span>
+                                    <a href="mailto:safiyakhan5850@gmail.com" class="method-val">safiyakhan5850@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <div class="method-icon"><i data-lucide="map-pin"></i></div>
+                                <div class="method-content">
+                                    <span class="method-label">Location</span>
+                                    <span class="method-val">Satara , Maharashtra, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <h4>Connect Online:</h4>
+                            <div class="social-links">
+                                <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub"><i data-lucide="github"></i></a>
+                                <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                                <a href="https://twitter.com" target="_blank" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form id="contact-form" class="contact-form-glass">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user"></i>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <span class="error-msg" id="name-error">Name is required.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="at-sign"></i>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                                <span class="error-msg" id="email-error">Enter a valid email address.</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="bookmark"></i>
+                                <input type="text" id="subject" name="subject" required placeholder="Hardware Collaboration">
+                            </div>
+                            <span class="error-msg" id="subject-error">Subject is required.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <div class="input-wrapper text-wrapper">
+                                <i data-lucide="message-square"></i>
+                                <textarea id="message" name="message" rows="5" required placeholder="Describe your project, team opportunity, or just say hello..."></textarea>
+                            </div>
+                            <span class="error-msg" id="message-error">Please type a message.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit-btn" id="submit-btn">
+                            <span>Compile & Send</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Safiya Khan. All rights reserved.</p>
+            <p class="footer-signature">
+                Built with <i data-lucide="cpu" class="foot-icon"></i> &amp; <i data-lucide="code" class="foot-icon"></i> in San Francisco.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Back to top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+    <script>
+        // Initialize Lucide icons on page load
+        lucide.createIcons();
+    </script>
+</body>
+</html>
